@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Huffman Coder Visual</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Huffman Coder Visual</h1>
+    <p>Generate Huffman codes from input text, then encode/decode.</p>
+
+    <label for="source">Input Text</label>
+    <textarea id="source" rows="6">data compression matters when bandwidth is limited and repeated symbols appear often</textarea>
+
+    <div class="buttons">
+      <button id="build">build huffman</button>
+      <button id="encode">encode</button>
+      <button id="decode">decode</button>
+      <button id="sample">sample</button>
+    </div>
+
+    <section class="card">
+      <h2>Code Table</h2>
+      <div id="table"></div>
+    </section>
+
+    <section class="card">
+      <h2>Encoded Bits</h2>
+      <textarea id="encoded" rows="6"></textarea>
+    </section>
+
+    <section class="card">
+      <h2>Decoded Text</h2>
+      <textarea id="decoded" rows="4" readonly></textarea>
+    </section>
+
+    <p id="stats">Ready.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
